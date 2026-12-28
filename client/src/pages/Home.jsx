@@ -118,21 +118,25 @@ export function Home({ isSaved, onToggleSave }) {
               fontFamily: "system-ui, -apple-system, sans-serif",
             }}
           >
-            <div>
-              <strong style={{ fontSize: "1.35rem", display: "block" }}>
-                12+
-              </strong>
-              <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
-                Published Editions
-              </span>
-            </div>
-            <div>
-              <strong style={{ fontSize: "1.35rem", display: "block" }}>
-                300 GSM
-              </strong>
-              <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
-                Archival Cotton Stock
-              </span>
+            <div className="hero-stats">
+              <div>
+                <strong style={{ fontSize: "1.35rem", display: "block" }}>12+</strong>
+                <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
+                  Published Editions
+                </span>
+              </div>
+              <div>
+                <strong style={{ fontSize: "1.35rem", display: "block" }}>300 GSM</strong>
+                <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
+                  Archival Cotton Stock
+                </span>
+              </div>
+              <div>
+                <strong style={{ fontSize: "1.35rem", display: "block" }}>Signed / 50</strong>
+                <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
+                  Numbered Print Runs
+                </span>
+              </div>
             </div>
             <div>
               <strong style={{ fontSize: "1.35rem", display: "block" }}>
