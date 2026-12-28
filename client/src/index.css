@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+
 :root {
   --paper: #f6f1e7;
   --paper-elevated: #fbf8f2;
@@ -66,6 +69,51 @@ body {
 .seal-btn:hover {
   background: var(--vermilion-hover);
   transform: translateY(-1px);
+}
+
+/* Navbar brand */
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+/* Studio title */
+.navbar-brand-title {
+  font-family: "Arial";
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+/* Studio logo */
+.navbar-logo {
+  height: 28px;
+  width: auto;
+  max-width: 65px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.navbar-brand:hover .navbar-logo {
+  transform: scale(1.06);
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+  .navbar-brand-title {
+    font-size: 1.5rem;
+  }
+
+  .navbar-logo {
+    height: 32px;
+  }
 }
 
 /* Home Page Editorial Sections */

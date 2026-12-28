@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Bookmark, Feather, Menu, X } from "lucide-react";
+import { Bookmark, Menu, X } from "lucide-react";
 
-export function Navbar({ savedCount }) {
+export function Navbar({ savedCount, logoSrc = "/logo.png" }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const linkStyle = ({ isActive }) => ({
@@ -39,21 +39,16 @@ export function Navbar({ savedCount }) {
           gap: "1rem",
         }}
       >
-        <Link
-          to="/"
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            gap: "0.55rem",
-            textDecoration: "none",
-            color: "var(--ink)",
-            fontWeight: 700,
-            fontSize: "1.15rem",
-            letterSpacing: "0.02em",
-          }}
-        >
-          <Feather size={20} color="var(--vermilion)" />
-          <span>Kaarthaveerya Studio</span>
+        <Link to="/" className="navbar-brand">
+          <img
+            src={logoSrc}
+            alt="Kaarthaveerya Studio logo"
+            className="navbar-logo"
+          />
+
+          <span className="navbar-brand-title">
+            Kaarthaveerya Studio
+          </span>
         </Link>
 
         <nav
