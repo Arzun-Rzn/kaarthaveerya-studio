@@ -138,14 +138,6 @@ export function Home({ isSaved, onToggleSave }) {
                 </span>
               </div>
             </div>
-            <div>
-              <strong style={{ fontSize: "1.35rem", display: "block" }}>
-                Signed / 50
-              </strong>
-              <span style={{ fontSize: "0.82rem", color: "var(--ink-muted)" }}>
-                Numbered Print Runs
-              </span>
-            </div>
           </div>
         </div>
 
