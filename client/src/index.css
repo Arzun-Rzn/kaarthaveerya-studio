@@ -82,9 +82,9 @@ body {
 
 /* Studio title */
 .navbar-brand-title {
-  font-family: "Arial";
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   font-size: 1.4rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: 0.015em;
   line-height: 1;
   color: var(--ink);
